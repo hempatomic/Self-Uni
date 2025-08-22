@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Class">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f1115">
+<title>Class in My Phone — Teacher + Worksheets</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div class="container">
+  <h1>Class in My Phone</h1><div class="small">1‑year evening program • offline • add to Home Screen</div>
+  <div class="controls">
+    <button id="installBtn" class="btn">➕ Add to Home Screen</button>
+    <button id="exportBtn" class="btn">⤓ Export</button>
+    <label class="btn" for="importInput">⤒ Import</label><input id="importInput" type="file" accept="application/json" class="hidden">
+    <button id="printBtn" class="btn">🖨️ Print</button><button id="resetBtn" class="btn">♻️ Reset</button><button id="modeBtn" class="btn">🌓 Theme</button>
+  </div>
+  <div class="progress"><div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div><div class="badge"><span id="progressText">0%</span></div></div>
+  <nav class="schedule"><div>4:30–6:00 🎮 Gaming</div><div>6:00–7:00 🏋️ Fitness & Nutrition</div><div>7:00–7:30 🍽️ Break</div><div>7:30–8:30 🇩🇪 German</div><div>8:30–9:30 📖 Bible Study</div></nav>
+  <div class="tabs"><button class="tab active" data-tab="orientation">Orientation</button><button class="tab" data-tab="weeks">Weeks 1–52</button><button class="tab" data-tab="resources">Resources</button></div>
+</div></header>
+<main class="container"><section id="orientation" class="card"></section><section id="weeks" class="card hidden"></section><section id="resources" class="card hidden"></section></main>
+<div id="toast" class="toast">Saved</div>
+<script src="app.js"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('service-worker.js'));}</script>
+</body></html>
